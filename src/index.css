@@ -1,0 +1,12 @@
+@import "tailwindcss";
+input {
+  outline: none;
+}
+.container {
+  max-width: 1240px;
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-left: 20px;
+  padding: 20px;
+}

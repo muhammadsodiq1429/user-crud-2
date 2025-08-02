@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fname": "John",
+      "lname": "Doe",
+      "age": 32,
+      "gender": "male"
+    },
+    {
+      "id": "0e56",
+      "fname": "ali",
+      "lname": "muhammad",
+      "age": "12",
+      "gender": "male"
+    },
+    {
+      "id": "1d30",
+      "fname": "ali",
+      "lname": "jon",
+      "age": "12",
+      "gender": "male"
+    },
+    {
+      "id": "d751",
+      "fname": "ali",
+      "lname": "jon",
+      "age": "12",
+      "gender": "male"
+    },
+    {
+      "id": "0fd8",
+      "fname": "mubina",
+      "lname": "sodiq",
+      "age": "12",
+      "gender": "female"
+    }
+  ]
+}
